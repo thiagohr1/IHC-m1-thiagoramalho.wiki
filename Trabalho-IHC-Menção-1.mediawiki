@@ -1,0 +1,36 @@
+='''Interação Humano Computador - Trabalho de Revisão de Tecnologias WEB '''=
+'''Aluno:'''
+* Thiago Henrique Ramalho  RA: 21603776
+=='''1. Descrição do Website'''==
+O site selecionado para análise foi o [[https://www.nike.com.br/]], o site é uma loja virtual que tem como seu produto roupas, tênis, acessórios e artigos esportivos, tanto para o público masculino quanto para o feminino. O objetivo do site é expor a variedade de produtos e a venda dos mesmos.
+<br><br> Os modelos de interação com o usuários são feitos com uma linguagem bem simples e responsiva, facilitando a navegação por intuição. O site também pelo tempo analisado apresentou garantias de funcionalidade, não ficando fora do ar e apresentando um conteúdo bem relevante para quem visita.
+<br><br>
+=='''2. Metodologia de Análise'''==
+O trabalho foi realizado entre o período do dia 17/04/21 ao dia 23/04/21 de forma individual. Porém a análise foi feita com participação de familiares, para melhor entender a usabilidade, com perfis de usuários diferentes. Primeiramente foi avaliado a navegação, se era fácil encontrar o algum produto especifico previamente selecionado e junto a isso foi também avaliado a facilidade de encontrar esse produto. Podendo ser encontrado pelos mecanismos de busca ou buscando por seções.
+<br><br> O site tem como seu principal serviço a venda de seus produtos, mas oferece também alguns recursos que ajudam a captação e conversão de mais clientes. Foram observados recursos como uma newsletter, que tem como objetivo de informar seus produtos, lançamentos, ofertas e captação de informações relevantes sobre seu consumidor. Também foi observado o cartão presente, onde o consumidor pode abastecê-lo e utiliza-lo de maneira individual ou dar de presente para colaboradores parceiros. E outro recurso também observado foi o de '''Membership''', onde há benefícios exclusivos como produtos exclusivos, acesso antecipado a lançamentos, frete grátis a partir de um valor especifico e por ultimo acesso exclusivo aos aplicativos da rede. Nike Run club, Nike Training club e por ultimo SNKRS. Os nichos onde empresa Nike está atuando são Moda/Esporte/Saúde.
+<br><br>
+=='''3. Descrição do Website'''==
+==='''3.1 Visão geral'''===
+O site funciona de maneira simples, os produtos são organizados e categorizados de maneira que fique fácil a sua busca, são separados por várias seções que ajudam o consumidor. tendo produtos e serviços em destaque para chamar ainda mais atenção. Os mecanismos de ajuda são eficientes e fáceis de serem encontrados. o Site utiliza de cores como branco e preto e deixam seus produtos chamarem atenção com diferentes cores e estilos.
+==='''3.2 Facilidade de uso'''===
+O site é bem fácil de ser utilizado e bem intuitivo. os mecanismos de busca funcionam corretamente, os filtros facilitam muito você encontrar o produto desejado, as informações de compra , forma de pagamento e devolução estão presentes de forma explicita. O sistema de suporte do usuário bem simples de ser encontrado e apresenta todas informações necessárias.
+==='''3.3 Lista de Features'''===
+# Newsletter
+# Membership
+# Ofertas e descontos
+# Cartão Presente
+==='''3.4 Aplicações e benefícios'''===
+A newsletter pode ser aplicada de forma que além de coletar dados para futuros contatos com o consumidor ela ajuda a informar o que está acontecendo na empresa. Com descontos, novidades, informativos e muito mais. O plano membership trás diversos benefícios para o consumidor como acesso aplicativo a área membro de aplicativos da rede Nike. Como Nike Run Club pra quem tem interesse em corrida, Nike training club para que tem interesse em fazer exercícios com a possibilidade a cada treino concluído de acumular créditos para comprar novos produtos. E também acesso antecipado a coleções e ofertas exclusivas.
+E o cartão presente é uma forma de você abastecer seu cartão e utilizar no período de um ano em qualquer loja nike ou no site. Com a possibilidade de dar de presente para terceiros.
+==='''3.5 Área/Nicho'''===
+A empresa Nike atua no nicho de moda, esportes e saúde. Por meio de suas coleções de roupa que são diversificadas para qualquer tipo de esporte, eles apresentam também a moda casual. E por meio dos aplicativos que incentivam a execução de exercícios impulsionam as pessoas ainda mais a melhorarem suas saúdes e continuarem comprando seus produtos.
+=='''4. Arquitetura'''==
+O site utiliza códigos na linguagem JavaScript e HTML, apresenta certificado HTTPS/SSL de seguranca , tem como a empresa tiggee como resposavel pelo webhosting e domínio de acordo com o aplicativo [[https://builtwith.com/]].
+=='''5. Comentários'''==
+O site da Nike é bem completo, além de ser simples e intuitivo.
+
+
+
+
+
+
