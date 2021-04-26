@@ -1,6 +1,6 @@
 ='''Interação Humano Computador - Trabalho de Revisão de Tecnologias WEB '''=
 '''Aluno:'''
-* Thiago Henrique Ramalho  RA: 21603776
+* Thiago Henrique Ramalho  RA: 21603776          
 =='''1. Descrição do Website'''==
 O site selecionado para análise foi o [[https://www.nike.com.br/]], o site é uma loja virtual que tem como seu produto roupas, tênis, acessórios e artigos esportivos, tanto para o público masculino quanto para o feminino. O objetivo do site é expor a variedade de produtos e a venda dos mesmos.
 <br><br> Os modelos de interação com o usuários são feitos com uma linguagem bem simples , facilitando a navegação por intuição. O site também pelo tempo analisado apresentou garantias de funcionalidade, não ficando fora do ar e apresentando um conteúdo bem relevante para quem visita.
