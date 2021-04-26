@@ -3,7 +3,7 @@
 * Thiago Henrique Ramalho  RA: 21603776
 =='''1. Descrição do Website'''==
 O site selecionado para análise foi o [[https://www.nike.com.br/]], o site é uma loja virtual que tem como seu produto roupas, tênis, acessórios e artigos esportivos, tanto para o público masculino quanto para o feminino. O objetivo do site é expor a variedade de produtos e a venda dos mesmos.
-<br><br> Os modelos de interação com o usuários são feitos com uma linguagem bem simples e responsiva, facilitando a navegação por intuição. O site também pelo tempo analisado apresentou garantias de funcionalidade, não ficando fora do ar e apresentando um conteúdo bem relevante para quem visita.
+<br><br> Os modelos de interação com o usuários são feitos com uma linguagem bem simples , facilitando a navegação por intuição. O site também pelo tempo analisado apresentou garantias de funcionalidade, não ficando fora do ar e apresentando um conteúdo bem relevante para quem visita.
 <br><br>
 =='''2. Metodologia de Análise'''==
 O trabalho foi realizado entre o período do dia 17/04/21 ao dia 23/04/21 de forma individual. Porém a análise foi feita com participação de familiares, para melhor entender a usabilidade, com perfis de usuários diferentes. Primeiramente foi avaliado a navegação, se era fácil encontrar o algum produto especifico previamente selecionado e junto a isso foi também avaliado a facilidade de encontrar esse produto. Podendo ser encontrado pelos mecanismos de busca ou buscando por seções.
